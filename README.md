@@ -171,6 +171,8 @@ Native macOS/iOS apps and packages built on MLX. See also: [mlx-swift](https://g
 - 🦅 [f5-tts-swift](https://github.com/lucasnewman/f5-tts-swift) — F5-TTS implementation in Swift using MLX. ![](https://img.shields.io/github/stars/lucasnewman/f5-tts-swift?style=flat-square)
 - 🦅 [mlx-swift-structured](https://github.com/petrukha-ivan/mlx-swift-structured) — Structured output generation in Swift with MLX. ![](https://img.shields.io/github/stars/petrukha-ivan/mlx-swift-structured?style=flat-square)
 - 🦅 [Glosik](https://github.com/rudrankriyam/Glosik) — F5-TTS using MLX Swift. ![](https://img.shields.io/github/stars/rudrankriyam/Glosik?style=flat-square)
+- 🦅 [Pippa](https://github.com/tschnorpfeil/pippa) — Free, MIT-licensed native SwiftUI AI agent for macOS powered by oMLX (Qwen 4 35B / Ornith 1.5 9B) with Mail, Calendar, Files, Touch ID Vault, and one-click Undo. ![](https://img.shields.io/github/stars/tschnorpfeil/pippa?style=flat-square)
+
 
 ## Benchmarks
 
